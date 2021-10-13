@@ -9,7 +9,7 @@
 * \# of commits
 
 ### ECMAScript Compatibility
-* Promises support
+* Promise support
 * BigInt support
 * Template Literal support
 * Improved Test262 harnass
