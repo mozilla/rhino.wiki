@@ -4,7 +4,7 @@
 # [Rhino 1.7.14](https://github.com/mozilla/rhino/milestone/14)
 Links
 * [1.7.14 milestone](https://github.com/mozilla/rhino/milestone/14)
-* [Merged PRs](https://github.com/mozilla/rhino/pulls?page=1&q=is%3Apr+merged%3A%3E%3D2020-09-02)
+* [Merged PRs](https://github.com/mozilla/rhino/pulls?page=1&q=is%3Apr+merged%3A%3E%3D2020-09-02) (TODO add enddate to search arguments once known)
 
 Stats
 * \# of collaborators
