@@ -49,6 +49,7 @@ See https://github.com/mozilla/rhino/issues?q=milestone%3A%22Release+1.7.14%22+l
 ## Embedding Rhino
 * #864 Context now implements Closable
 * #865 Introduction of LambdaFunction and LambdaConstructor, to be used to represent Java lambda functions as native JavaScript functions and also can be used to construct an entire class out of lambdas
+* #911 Throw InternalError instead of wrapped JavaException if thrown Java Exception class is not visible due to class shutter
 
 ### Distribution
 * #873 Automatic module names
