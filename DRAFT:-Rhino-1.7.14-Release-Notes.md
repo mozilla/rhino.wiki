@@ -54,11 +54,11 @@ See https://github.com/mozilla/rhino/issues?q=milestone%3A%22Release+1.7.14%22+l
 * #873 Automatic module names
 
 ### Internals
-* Introduced Java Code Formatting through spotless
 * #878 Removed idSwitch
 * #896 SlotMap and Slot refactoring
 * #922 Started extracting logic related to Abstract Operations as defined by the ECMAScript specification 
 
 ### Misc.
+* Introduced Java Code Formatting through spotless
 * Moved to CircleCI (instead of Travis)
 * Enabled Gitlab CI, running tests on multiple Java versions
