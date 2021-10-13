@@ -1,3 +1,6 @@
+# _Work in progress: drafting up the Release Notes for the 1.7.14 Release, see #966. Page will be removed once 1.7.14 is released_
+
+
 # [Rhino 1.7.14](https://github.com/mozilla/rhino/milestone/14)
 
 ## Highlights
