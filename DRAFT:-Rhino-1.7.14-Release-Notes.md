@@ -37,6 +37,9 @@ Stats
 * Error handling
 * NativeArray.subList()
 
+### Modularity (JPMS)
+* Automatic module names (#873)
+
 ### Internals
 * Removed idSwitch
 * Slot refactoring
