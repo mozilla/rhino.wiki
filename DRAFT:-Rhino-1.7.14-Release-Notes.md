@@ -20,11 +20,14 @@ Stats
 * globalThis
 * Exponential operator
 * Short-hand property names
+* Object.values / Object.entries / Object.fromEntries
 
 ### Test262 test suite
 * Running against a much newer version
 * Improved documentation for running the Test262 suite
 * Support added for automatically regenerating the test262.properties file based on actual passage of tests
+* Improved feedback about reason of test failures
+
 
 ### Performance
 *
@@ -32,12 +35,13 @@ Stats
 ### Java Interop
 * Delegator enhancements
 * Error handling
+* NativeArray.subList()
 
 ### Internals
 * Removed idSwitch
 * Slot refactoring
 * Lamba function support
-* Updated 
+* Started extracting logic related to Abstract Operations as defined by the ECMAScript specification (#922)
 
 ### Misc.
 * Setup Gitlab CI, running tests on multiple Java versions
