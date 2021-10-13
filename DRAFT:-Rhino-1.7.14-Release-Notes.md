@@ -6,11 +6,11 @@ Links
 * [1.7.14 milestone](https://github.com/mozilla/rhino/milestone/14)
 * [Merged PRs](https://github.com/mozilla/rhino/pulls?page=1&q=is%3Apr+merged%3A%3E%3D2020-09-02)
 
-## Highlights
-### Some stats:
+Stats
 * \# of collaborators
 * \# of commits
 
+## Highlights
 ### ECMAScript Compatibility
 * Promise support
 * BigInt support
