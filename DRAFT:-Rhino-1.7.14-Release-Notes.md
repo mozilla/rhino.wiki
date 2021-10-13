@@ -21,6 +21,11 @@ Stats
 * Exponential operator
 * Short-hand property names
 
+Test262 test suite
+* Running against a much newer version
+* Improved documentation for running the Test262 suite
+* Support added for automatically regenerating the test262.properties file based on actual passage of tests
+
 ### Performance
 *
 
@@ -30,6 +35,9 @@ Stats
 
 ### Internals
 * Removed idSwitch
+* Slot refactoring
+* Lamba function support
+* Updated 
 
 ### Misc.
 * Setup Gitlab CI, running tests on multiple Java versions
