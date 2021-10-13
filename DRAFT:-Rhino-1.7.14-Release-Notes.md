@@ -32,7 +32,7 @@ Note: There are PRs without matching issue and there are PRs with multiple issue
 [All bug fixes](https://github.com/mozilla/rhino/issues?q=milestone%3A%22Release+1.7.14%22+label%3Abug)
 
 ### Performance
-[All performance nehancements](https://github.com/mozilla/rhino/issues?q=milestone%3A%22Release+1.7.14%22+label%3APerformance)
+[All performance enhancements](https://github.com/mozilla/rhino/issues?q=milestone%3A%22Release+1.7.14%22+label%3APerformance)
 
 ### Java Interop
 [All Java Interop related cases](https://github.com/mozilla/rhino/issues?q=milestone%3A%22Release+1.7.14%22+label%3A%22Java+Interop%22)
@@ -40,7 +40,7 @@ Note: There are PRs without matching issue and there are PRs with multiple issue
 * JSON.stringify support on Java Objects
 
 ## Embedding Rhino
-[All Rhino embedding related cases](https://github.com/mozilla/rhino/issues?q=milestone%3A%22Release+1.7.14%22+label%3A%22embedding)
+[All Rhino embedding related cases](https://github.com/mozilla/rhino/issues?q=milestone%3A%22Release+1.7.14%22+label%3A%22%5C%22embedding%22+label%3A%22embedding+Rhino%22)
 * #864 Context now implements Closable
 * #865 Introduction of LambdaFunction and LambdaConstructor, to be used to represent Java lambda functions as native JavaScript functions and also can be used to construct an entire class out of lambdas
 * #911 Throw InternalError instead of wrapped JavaException if thrown Java Exception class is not visible due to class shutter
