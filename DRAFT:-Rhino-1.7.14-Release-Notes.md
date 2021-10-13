@@ -4,52 +4,60 @@
 # [Rhino 1.7.14](https://github.com/mozilla/rhino/milestone/14)
 Links
 * [1.7.14 milestone](https://github.com/mozilla/rhino/milestone/14)
+* [Issues](https://github.com/mozilla/rhino/issues?q=is%3Aissue+milestone%3A%22Release+1.7.14%22+)
 * [Merged PRs](https://github.com/mozilla/rhino/pulls?page=1&q=is%3Apr+merged%3A%3E%3D2020-09-02) (TODO add enddate to search arguments once known)
+Note: There are PRs without matching issue and there are PRs with multiple issues. For the best overview of this release, check the [1.7.14 milestone](https://github.com/mozilla/rhino/milestone/14)
 
 Stats
-* \# of collaborators
-* \# of commits
+* \# of collaborators:
+* \# of commits:
 
 ## Highlights
-### ECMAScript Compatibility
-* Promise support
-* BigInt support
-* Template Literal support
-* Improved Test262 harnass
-* JSON superSet
-* globalThis
-* Exponential operator
-* Short-hand property names
-* Object.values / Object.entries / Object.fromEntries
+### Features
+[All features](https://github.com/mozilla/rhino/issues?q=milestone%3A%22Release+1.7.14%22+label%3Afeature+is%3Aclosed)
 
-### Test262 test suite
-* Running against a much newer version
-* Improved documentation for running the Test262 suite
-* Support added for automatically regenerating the test262.properties file based on actual passage of tests
-* Improved feedback about reason of test failures
+#### New ECMAScript features
+* #160 Promise support
+* #837 BigInt support
+* #243 Template Literal support
+* #879 String.raw
+* #977 JSON superset
+* #932 globalThis
+* #838 Exponential operator
+* #853 Short-hand property names
+* #902 Object.values / Object.entries / Object.fromEntries
 
+#### Non-ECMAScript features
+# #153 stack property on Error Constructor
+# #888 support for Mozilla-styled Stack formatting
+
+### Test262 suite
+* Running against a much newer version of Test262 suite
+* Improved documentation for running the Test262 suite + more options to make running the tests easier & faster
+* #930 Support added for automatically regenerating the test262.properties file based on actual passage of tests
+* #930 Improved feedback about reason of test failures
 
 ### Performance
-*
+See https://github.com/mozilla/rhino/issues?q=milestone%3A%22Release+1.7.14%22+label%3APerformance
 
 ### Java Interop
-* Delegator enhancements
-* Error handling
-* NativeArray.subList()
+See https://github.com/mozilla/rhino/issues?q=milestone%3A%22Release+1.7.14%22+label%3A%22Java+Interop%22
+* #839 JavaScript for-of loop support for Java Iterables
+* JSON.stringify support on Java Objects
 
-### Modularity (JPMS)
-* Automatic module names (#873)
+## Embedding Rhino
+* #864 Context now implements Closable
+* #865 Introduction of LambdaFunction and LambdaConstructor, to be used to represent Java lambda functions as native JavaScript functions and also can be used to construct an entire class out of lambdas
+
+### Distribution
+* #873 Automatic module names
 
 ### Internals
-* Removed idSwitch
-* Slot refactoring
-* Lamba function support
-* Started extracting logic related to Abstract Operations as defined by the ECMAScript specification (#922)
+* Introduced Java Code Formatting through spotless
+* #878 Removed idSwitch
+* #896 SlotMap and Slot refactoring
+* #922 Started extracting logic related to Abstract Operations as defined by the ECMAScript specification 
 
 ### Misc.
-* Setup Gitlab CI, running tests on multiple Java versions
-
-### Bugs
-* 
-
-
+* Moved to CircleCI (instead of Travis)
+* Enabled Gitlab CI, running tests on multiple Java versions
