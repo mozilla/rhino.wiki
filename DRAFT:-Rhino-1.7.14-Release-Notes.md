@@ -9,15 +9,11 @@ Links
 
 Note: There are PRs without matching issue and there are PRs with multiple issues. For the best overview of this release, check the [1.7.14 milestone](https://github.com/mozilla/rhino/milestone/14)
 
-Stats
-* \# of collaborators:
-* \# of commits:
-
 ## Highlights
 ### Features
 [All features](https://github.com/mozilla/rhino/issues?q=milestone%3A%22Release+1.7.14%22+label%3Afeature+is%3Aclosed)
 
-#### New ECMAScript features
+#### ECMAScript features
 * #160 Promise support
 * #837 BigInt support
 * #243 Template Literal support
@@ -32,11 +28,8 @@ Stats
 * #153 stack property on Error Constructor
 * #888 support for Mozilla-styled Stack formatting
 
-### Test262 suite
-* Running against a much newer version of Test262 suite
-* Improved documentation for running the Test262 suite + more options to make running the tests easier & faster
-* #930 Support added for automatically regenerating the test262.properties file based on actual passage of tests
-* #930 Improved feedback about reason of test failures
+### Bugs
+See https://github.com/mozilla/rhino/issues?q=milestone%3A%22Release+1.7.14%22+label%3Abug
 
 ### Performance
 See https://github.com/mozilla/rhino/issues?q=milestone%3A%22Release+1.7.14%22+label%3APerformance
@@ -50,6 +43,12 @@ See https://github.com/mozilla/rhino/issues?q=milestone%3A%22Release+1.7.14%22+l
 * #864 Context now implements Closable
 * #865 Introduction of LambdaFunction and LambdaConstructor, to be used to represent Java lambda functions as native JavaScript functions and also can be used to construct an entire class out of lambdas
 * #911 Throw InternalError instead of wrapped JavaException if thrown Java Exception class is not visible due to class shutter
+
+### Test262 suite
+* Running against a much newer version of Test262 suite
+* Improved documentation for running the Test262 suite + more options to make running the tests easier & faster
+* #930 Support added for automatically regenerating the test262.properties file based on actual passage of tests
+* #930 Improved feedback about reason of test failures
 
 ### Distribution
 * #873 Automatic module names
