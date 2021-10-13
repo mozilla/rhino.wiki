@@ -29,8 +29,8 @@ Stats
 * #902 Object.values / Object.entries / Object.fromEntries
 
 #### Non-ECMAScript features
-# #153 stack property on Error Constructor
-# #888 support for Mozilla-styled Stack formatting
+* #153 stack property on Error Constructor
+* #888 support for Mozilla-styled Stack formatting
 
 ### Test262 suite
 * Running against a much newer version of Test262 suite
