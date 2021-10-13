@@ -10,8 +10,13 @@
 
 ### ECMAScript Compatibility
 * Promises support
+* BigInt support
 * Template Literal support
 * Improved Test262 harnass
+* JSON superSet
+* globalThis
+* Exponential operator
+* Short-hand property names
 
 ### Performance
 *
