@@ -4,8 +4,6 @@ Links
 * [1.7.14 milestone](https://github.com/mozilla/rhino/milestone/14)
 * [Merged PRs](https://github.com/mozilla/rhino/pulls?page=1&q=is%3Apr+merged%3A%3E%3D2020-09-02) (TODO add enddate to search arguments once known)
 
-Note: There are PRs without matching issue and there are PRs with multiple issues. For the best overview of this release, check the [1.7.14 milestone](https://github.com/mozilla/rhino/milestone/14)
-
 # Highlights
 ## Features
 #### ECMAScript features
