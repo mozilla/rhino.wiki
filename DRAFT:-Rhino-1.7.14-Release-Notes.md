@@ -60,7 +60,7 @@ Note: There are PRs without matching issue and there are PRs with multiple issue
 * #922 Started extracting logic related to Abstract Operations as defined by the ECMAScript specification 
 
 ### Misc.
-* #661 Rhino now listed in the [kangax ES6 Compatibility table](https://kangax.github.io/compat-table/es6/#rhino1_7_13)
+* #661 Rhino now listed in the [kangax ES6 Compatibility table](https://kangax.github.io/compat-table/es6) (must select the `Show obsolete platforms` in the upperleft corner)
 * #661 Rhino now available as a compilation target in Babel through @babel/preset-env:
 ```
 {
