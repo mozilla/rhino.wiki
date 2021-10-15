@@ -32,6 +32,7 @@ Links
 ## Java Interop
 * #839 JavaScript for-of loop support for Java Iterables
 * JSON.stringify support on Java Objects
+* #1031 delete() and length setting support in JavaScript on Java Lists
 
 [All Java Interop related cases](https://github.com/mozilla/rhino/issues?q=milestone%3A%22Release+1.7.14%22+label%3A%22Java+Interop%22)
 
