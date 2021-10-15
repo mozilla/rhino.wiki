@@ -33,7 +33,7 @@ Links
 ## Java Interop
 * #839 JavaScript for-of loop support for Java Iterables
 * JSON.stringify support on Java Objects
-* #1031 .delete() and .length setting support in JavaScript on Java Lists
+* #1031 delete operator and .length setting support in JavaScript on Java Lists
 * #901 java.util.subList() support on JavaScript Arrays in Java
 * #889 Automatically increase size of Java List instances on .put(...) if required
 
