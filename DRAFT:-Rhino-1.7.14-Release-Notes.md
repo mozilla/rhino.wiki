@@ -35,6 +35,7 @@ Links
 * JSON.stringify support on Java Objects
 * #1031 .delete() and .length setting support in JavaScript on Java Lists
 * #901 java.util.subList() support on JavaScript Arrays in Java
+* #889 Automatically increase size of Java List instances on .put(...) if required
 
 [All Java Interop related cases](https://github.com/mozilla/rhino/issues?q=milestone%3A%22Release+1.7.14%22+label%3A%22Java+Interop%22)
 
