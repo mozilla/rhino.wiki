@@ -16,6 +16,7 @@ Links
 * #838 Exponential operator
 * #853 Short-hand property names
 * #902 Object.values / Object.entries / Object.fromEntries
+* #883 Number.EPSILON
 
 #### Non-ECMAScript features
 * #153 stack property on Error Constructor
@@ -32,7 +33,8 @@ Links
 ## Java Interop
 * #839 JavaScript for-of loop support for Java Iterables
 * JSON.stringify support on Java Objects
-* #1031 delete() and length setting support in JavaScript on Java Lists
+* #1031 .delete() and .length setting support in JavaScript on Java Lists
+* #901 java.util.subList() support on JavaScript Arrays in Java
 
 [All Java Interop related cases](https://github.com/mozilla/rhino/issues?q=milestone%3A%22Release+1.7.14%22+label%3A%22Java+Interop%22)
 
