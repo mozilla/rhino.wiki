@@ -1,3 +1,7 @@
+# Links
+* [1.7.15 milestone](https://github.com/mozilla/rhino/milestone/17)
+* [All merged PRs](https://github.com/mozilla/rhino/pulls?q=is%3Apr+is%3Aopen+merged%3A%3E%3D2021-11-29)
+
 # Highlights
 ## Features
 #### ECMAScript features
