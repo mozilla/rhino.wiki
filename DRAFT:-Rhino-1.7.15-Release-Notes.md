@@ -8,6 +8,7 @@
 ## Features
 #### ECMAScript features
 * #1061 Promise.allSettled (@grob)
+* #965 ES2019 Optional Catch binding (@tuchida)
 
 #### Non-ECMAScript features
 * 
