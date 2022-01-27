@@ -2,7 +2,7 @@
 
 # Links
 * [1.7.15 milestone](https://github.com/mozilla/rhino/milestone/17)
-* [All merged PRs](https://github.com/mozilla/rhino/pulls?q=is%3Apr+merged%3A%3E%3D2022-01-06+is%3Aclosed+)
+* [All merged PRs](https://github.com/mozilla/rhino/pulls?q=is%3Apr+merged%3A%3E%3D2022-01-07+is%3Aclosed+)
 
 # Highlights
 ## Features
