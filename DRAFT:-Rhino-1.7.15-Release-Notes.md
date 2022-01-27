@@ -34,7 +34,7 @@
 * 
 
 ## Distribution
-* 
+* #1163 proper import package instructions in the OSGi manifest (@makusuko)
 
 ## Internals
 * 
