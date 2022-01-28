@@ -7,7 +7,8 @@
 # Highlights
 ## Features
 #### ECMAScript features
-* #1061 Promise.allSettled (@grob)
+* #1052 ES2022 Object.hasOwn() (@archethic)
+* #1061 ES2020 Promise.allSettled() (@grob)
 * #965 ES2019 Optional Catch binding (@tuchida)
 
 #### Non-ECMAScript features
