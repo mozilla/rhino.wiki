@@ -38,7 +38,7 @@
 * #1163 proper import package instructions in the OSGi manifest (@makusuko)
 
 ## Internals
-* 
+* #1159 reformatted all remaining files to confirm to our formatting rules (@tuchida)
 
 ## Misc.
 * 
