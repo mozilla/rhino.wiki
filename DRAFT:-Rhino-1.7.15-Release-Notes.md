@@ -11,6 +11,7 @@
 * #1061 ES2020 Promise.allSettled() (@grob)
 * #965 ES2019 Optional Catch binding (@tuchida)
 * #961 ES2015 Regex y flag (Sticky) (@rbri)
+* #934 ES2017 Object.getOwnPropertyDescriptors  (@tuchida)
 
 #### Non-ECMAScript features
 * 
