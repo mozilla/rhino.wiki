@@ -43,7 +43,7 @@
 * #1159 reformatted all remaining files to confirm to our formatting rules (@tuchida)
 
 ## Misc.
-* 
+* #1185 Made sure the language stats on the GitHub repo are correct
   
 ## Thanks!
 
