@@ -14,7 +14,8 @@
 * #961 ES2015 Regex y flag (Sticky) (@rbri)
 
 #### Non-ECMAScript features
-* #1012 console implementation (@maxisTekfield)
+* #1012 console implementation (@maxisTekfield):  
+    Enabled by default in the Shell, available for embedders to implement by calling [`NativeConsole.init(...)`](https://github.com/mozilla/rhino/blob/master/src/org/mozilla/javascript/NativeConsole.java#L49), providing an implementation of [`NativeConsole.ConsolePrinter`](https://github.com/mozilla/rhino/blob/master/src/org/mozilla/javascript/NativeConsole.java#L40) as 3rd parameter
 
 [All features](https://github.com/mozilla/rhino/issues?q=milestone%3A%22Release+1.7.15%22+label%3Afeature+is%3Aclosed)
 
