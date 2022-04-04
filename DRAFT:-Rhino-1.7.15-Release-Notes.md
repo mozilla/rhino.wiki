@@ -14,7 +14,7 @@
 * #961 ES2015 Regex y flag (Sticky) (@rbri)
 
 #### Non-ECMAScript features
-* 
+* #1012 console implementation (@maxisTekfield)
 
 [All features](https://github.com/mozilla/rhino/issues?q=milestone%3A%22Release+1.7.15%22+label%3Afeature+is%3Aclosed)
 
