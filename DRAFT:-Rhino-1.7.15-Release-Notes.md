@@ -12,6 +12,8 @@
 * #965 ES2019 Optional Catch binding (@tuchida)
 * #934 ES2017 Object.getOwnPropertyDescriptors  (@tuchida)
 * #961 ES2015 Regex y flag (Sticky) (@rbri)
+* ECMA-402 Added new [INTL_402 feature flag](https://github.com/mozilla/rhino/blob/49fa79350ea14df784fc08f07d3f44c9f3801f34/src/org/mozilla/javascript/Context.java#L350) in Context (@rbri)
+* ECMA-402 Support for (single) Locale param on .toLocaleLower/UpperCase methods of String (@rbri)
 
 #### Non-ECMAScript features
 * #1012 console implementation (@MaxisTekfield):  
@@ -21,6 +23,9 @@
 
 ## Bugs
 [All bug fixes](https://github.com/mozilla/rhino/issues?q=milestone%3A%22Release+1.7.15%22+label%3Abug)
+
+* Proper handling of Symbols in JSON.stringify (@rbri)
+* Properly send the `key` parameter as String into .toJSON(key) for array indexes (@rbri)
 
 ## Performance
 [All performance enhancements](https://github.com/mozilla/rhino/issues?q=milestone%3A%22Release+1.7.15%22+label%3APerformance)
