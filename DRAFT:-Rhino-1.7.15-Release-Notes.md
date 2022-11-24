@@ -38,7 +38,6 @@
 ## Embedding Rhino
 * #1012 Rhino now ships with a console.log/debug/warn/... implementation. However, it's only enabled by default in the Shell. Embedders who choose to can include it in their embedding by calling [`NativeConsole.init(...)`](https://github.com/mozilla/rhino/blob/master/src/org/mozilla/javascript/NativeConsole.java#L49), providing an implementation of [`NativeConsole.ConsolePrinter`](https://github.com/mozilla/rhino/blob/master/src/org/mozilla/javascript/NativeConsole.java#L40) as 3rd parameter
 
-Also see #1012 console implementation
 [All Rhino embedding related cases](https://github.com/mozilla/rhino/issues?q=milestone%3A%22Release+1.7.15%22+label%3A%22embedding+Rhino%22+)
 
 ## Test262 suite
