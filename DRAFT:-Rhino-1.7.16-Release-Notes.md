@@ -2,7 +2,7 @@
 
 # Links
 * [1.7.16 milestone](https://github.com/mozilla/rhino/milestone/20)
-* [All merged PRs](https://github.com/mozilla/rhino/pulls?q=is%3Apr+merged%3A%3E%3D2022-01-07+is%3Aclosed+)
+* [All merged PRs](https://github.com/mozilla/rhino/pulls?q=is%3Apr+merged%3A%3E%3D2024-05-04+is%3Aclosed+)
 
 # Highlights
 ## Features
@@ -12,7 +12,7 @@
 #### Non-ECMAScript features
 * 
 
-[All features](https://github.com/mozilla/rhino/issues?q=milestone%3A%22Release+1.7.1u%22+label%3Afeature+is%3Aclosed)
+[All features](https://github.com/mozilla/rhino/issues?q=milestone%3A%22Release+1.7.16%22+label%3Afeature+is%3Aclosed)
 
 ## Bugs
 [All bug fixes](https://github.com/mozilla/rhino/issues?q=milestone%3A%22Release+1.7.16%22+label%3Abug)
