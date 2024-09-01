@@ -2,8 +2,7 @@
 
 # Links
 * [1.7.16 milestone](https://github.com/mozilla/rhino/milestone/20)
-* [All merged PRs](https://github.com/mozilla/rhino/pulls?q=is%3Apr+merged%3A%3E%3D2024-05-04+is%3Aclosed+)
-
+* [All merged PRs](https://github.com/mozilla/rhino/pulls?q=is%3Apr+merged%3A%3E%3D2024-05-04T01+is%3Aclosed+sort%3Acreated-asc+)
 # Highlights
 ## Features
 #### ECMAScript features
