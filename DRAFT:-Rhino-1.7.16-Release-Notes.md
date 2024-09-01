@@ -1,7 +1,7 @@
 ## %%releaseDate%%
 
 # Links
-* [1.7.16 milestone](https://github.com/mozilla/rhino/milestone/18)
+* [1.7.16 milestone](https://github.com/mozilla/rhino/milestone/20)
 * [All merged PRs](https://github.com/mozilla/rhino/pulls?q=is%3Apr+merged%3A%3E%3D2022-01-07+is%3Aclosed+)
 
 # Highlights
